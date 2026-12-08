@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Olá! Sou Guilherme Kuskowski<br>💻 Engenheiro de Software<br>🐍 Python • ⚡ JS • ☕ Java<br>
+👋 Olá! Sou Guilherme Kuskowski<br>💻 Engenheiro de Software<br><br>
 
 
 ## 🌐 Socials:
